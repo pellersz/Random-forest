@@ -1,9 +1,6 @@
 ## Random forest 
 This project contains an implementation of the Random Forest algorithm and also some testing done with it.
 
-#### Results found
-The results obtained and description of the algorithm can be found in the file: `random\_forest.pdf`
-
 #### How to build
 run `uv run setup.py build_ext --inplace` then `uv run main.py` or just run the `full_run.sh` script
 
@@ -17,3 +14,18 @@ run `uv run setup.py build_ext --inplace` then `uv run main.py` or just run the 
 
 #### Tested on 
 https://archive.ics.uci.edu/dataset/183/communities+and+crime
+
+#### Results found
+<img width="666" height="381" alt="image" src="https://github.com/user-attachments/assets/a11757cf-1ad0-474b-b0eb-39ceafbc847c" />
+
+accuracy: `no_of_correct_pred / total_no_of_pred`
+
+precision: `true_positives / (true_positives + false_positives)`
+
+recall: `true_positives / (true_positives + false_negatives)`
+
+specificity: `true_negatives / (true_negatives + false_positives)`
+
+fscore: `2 / ((1 / (precision / division)) + (1 / (recall / division)))`
+
+For more details see `random_forest.pdf`
