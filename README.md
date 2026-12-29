@@ -29,3 +29,7 @@ specificity: `true_negatives / (true_negatives + false_positives)`
 fscore: `2 / ((1 / (precision / division)) + (1 / (recall / division)))`
 
 For more details see `random_forest.pdf`
+
+#### The process
+The implementation of this model was part of a two man project. My collegue implemented an NLP solution while I implemented the random forest solution.
+The process of analyzing a the classification problem we use ML on is documented in the `progess` directory
